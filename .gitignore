@@ -1,0 +1,17 @@
+/private/
+/OC076/
+*.zip
+*.log
+*.dmg
+*.chunklist
+*.pkg
+.DS_Store
+._*
+__pycache__/
+*.bak
+*.plist
+!**/Info.plist
+!/EFI/OC/config.plist
+**/backup.plist
+**/good.plist
+EFI/Microsoft/
